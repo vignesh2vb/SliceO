@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: url("./chatbot-bg.png") no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dark overlay */
+.chatbot-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+}
+
+/* Main Chatbot Card */
+.chatbot-container {
+    position: relative;
+    width: 420px;
+    height: 600px;
+
+    /* 🔥 Ultra glass effect */
+    background: rgba(255, 255, 255, 0.10);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    z-index: 2;
+
+    /* Soft glow instead of heavy shadow */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Header */
+.chat-header {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.35);
+    color: white;
+    border-radius: 18px 18px 0 0;
+}
+
+.chat-header h2 {
+    font-size: 20px;
+}
+
+.chat-header span {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.chat-header select {
+    padding: 5px;
+    border-radius: 6px;
+    border: none;
+}
+
+/* Chat Area */
+.chat-area {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+/* Messages */
+.user-msg, .bot-msg {
+    max-width: 75%;
+    padding: 10px 14px;
+    border-radius: 14px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.user-msg {
+    background: #007bff;
+    color: white;
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+}
+
+.bot-msg {
+    background: rgba(255,255,255,0.9);
+    color: #000;
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+}
+
+/* Input bar */
+.chat-input-bar {
+    display: flex;
+    padding: 10px;
+    background: rgba(0,0,0,0.3);
+    border-radius: 0 0 18px 18px;
+}
+
+.chat-input-bar input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    margin: 0 8px;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.send-btn {
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    cursor: pointer;
+}
